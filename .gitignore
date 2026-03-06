@@ -1,0 +1,9 @@
+
+# Keep environment variables out of version control
+
+/generated/prisma
+node_modules
+.env
+npm-debug.log
+Dockerfile
+docker-compose.override.yml
